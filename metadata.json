@@ -1,0 +1,6 @@
+{
+  "name": "Jungle Escape",
+  "description": "A 2D game of a lion escaping the jungle while hunting gazelles and avoiding predators, featuring synthesized WebAudio sounds and realistic graphics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
